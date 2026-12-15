@@ -384,3 +384,16 @@ body.is-intro .nav { opacity: 0; }
   box-shadow: 0 4px 12px rgba(11,26,46,.3);
 }
 @media (max-width: 520px) { .card__badge { top: 14px; left: 14px; font-size: .6rem; } }
+
+/* officers row: centered above the rest of the flock */
+.flock-officers {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: clamp(16px, 2.5vw, 28px);
+  max-width: 1180px; margin: 0 auto clamp(16px, 2.5vw, 28px);
+}
+.flock-officers[hidden] { display: none; }
+.flock-officers .card { width: clamp(210px, 22vw, 275px); }
+@media (max-width: 520px) {
+  .flock-officers { gap: 12px; margin-bottom: 12px; }
+  .flock-officers .card { width: calc(50% - 6px); }
+}

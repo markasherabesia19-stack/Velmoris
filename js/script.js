@@ -128,8 +128,8 @@ const STORY = [
   }
 
   function renderFlock() {
-    const grid = $("#flockGrid");
-    grid.innerHTML = MEMBERS.map((m, i) => `
+    const grid = $("#flockGrid"), officersRow = $("#flockOfficers"), section = $("#flock");
+    const card = (m, i) => `
       <button class="card reveal" type="button" style="--d:${i % 4}" data-name="${esc(m.name)}" aria-pressed="false" aria-label="${esc(m.name)}, tap to flip">
         <span class="card__inner">
           <span class="card__face card__front">
@@ -144,9 +144,16 @@ const STORY = [
             ${backHTML(m)}
           </span>
         </span>
-      </button>`).join("");
+      </button>`;
 
-    grid.addEventListener("click", (e) => {
+    // officers (anyone with a title) get their own centered row on top
+    const officers = MEMBERS.filter((m) => m.title);
+    const members = MEMBERS.filter((m) => !m.title);
+    officersRow.innerHTML = officers.map(card).join("");
+    officersRow.hidden = officers.length === 0;
+    grid.innerHTML = members.map(card).join("");
+
+    section.addEventListener("click", (e) => {
       const card = e.target.closest(".card");
       if (!card) return;
       const flipped = card.classList.toggle("is-flipped");
@@ -154,7 +161,7 @@ const STORY = [
     });
 
     // broken photo path → fall back to initials
-    $$(".card__photo img", grid).forEach((img) => img.addEventListener("error", () => {
+    $$(".card__photo img", section).forEach((img) => img.addEventListener("error", () => {
       const span = document.createElement("span");
       span.className = "card__initials";
       span.textContent = initials(img.closest(".card").dataset.name || "");
