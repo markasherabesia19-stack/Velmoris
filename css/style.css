@@ -374,3 +374,13 @@ body.is-intro .nav { opacity: 0; }
 }
 
 .flock-count { color: var(--gold); font-weight: 700; }
+
+/* officer badge (Batch Head, Secretary…) */
+.card__badge {
+  position: absolute; top: 18px; left: 18px; z-index: 1;
+  padding: .3em .8em; border-radius: 999px;
+  background: var(--gold); color: var(--denim-950);
+  font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(11,26,46,.3);
+}
+@media (max-width: 520px) { .card__badge { top: 14px; left: 14px; font-size: .6rem; } }

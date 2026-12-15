@@ -7,6 +7,10 @@
    ========================================================= */
 
 const MEMBERS = [
+  // Batch officers first
+  { name: "Nazh Fenedict Po", title: "Batch Head", nickname: "", photo: "assets/photos/members/27-po-nazh-fenedict.webp", role: "", likely: "", note: "" },
+  { name: "Aizza Olaran", title: "Batch Secretary", nickname: "", photo: "assets/photos/members/21-olaran.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 21-olaran.webp
+  // Members
   { name: "Mark Asher Abesia", nickname: "", photo: "assets/photos/members/01-abesia-mark-asher.webp", role: "", likely: "", note: "" },
   { name: "Abraham Alcantara", nickname: "", photo: "assets/photos/members/02-alcantara-abraham.webp", role: "", likely: "", note: "" },
   { name: "Janel Alcantara", nickname: "", photo: "assets/photos/members/03-alcantara-janel.webp", role: "", likely: "", note: "" },
@@ -26,13 +30,11 @@ const MEMBERS = [
   { name: "Christy Lenie Ann Kierulf", nickname: "", photo: "assets/photos/members/18-kierulf-christy-lenie-ann.webp", role: "", likely: "", note: "" },
   { name: "Meiji Leaño", nickname: "", photo: "assets/photos/members/19-leano-meiji.webp", role: "", likely: "", note: "" },
   { name: "Anilov Makabenta", nickname: "", photo: "assets/photos/members/20-makabenta-anilov.webp", role: "", likely: "", note: "" },
-  { name: "Olaran", nickname: "", photo: "assets/photos/members/21-olaran.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 21-olaran.webp
   { name: "Michelle Olasca", nickname: "", photo: "assets/photos/members/22-olasca-michelle.webp", role: "", likely: "", note: "" },
   { name: "Opiaza", nickname: "", photo: "assets/photos/members/23-opiaza.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 23-opiaza.webp
   { name: "Orita", nickname: "", photo: "assets/photos/members/24-orita.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 24-orita.webp
   { name: "Farche Pabilona", nickname: "", photo: "assets/photos/members/25-pabilona-farche.webp", role: "", likely: "", note: "" },
   { name: "Nathan Gen Palanas", nickname: "", photo: "assets/photos/members/26-palanas-nathan-gen.webp", role: "", likely: "", note: "" },
-  { name: "Nazh Fenedict Po", nickname: "", photo: "assets/photos/members/27-po-nazh-fenedict.webp", role: "", likely: "", note: "" },
   { name: "Nina Joan Raagas", nickname: "", photo: "assets/photos/members/28-raagas-nina-joan.webp", role: "", likely: "", note: "" },
   { name: "Kristine Ramasasa Ramasasa", nickname: "", photo: "assets/photos/members/29-ramasasa-kristine-ramasasa.webp", role: "", likely: "", note: "" },
   { name: "Ian Reign Redoña", nickname: "", photo: "assets/photos/members/30-redona-ian-reign.webp", role: "", likely: "", note: "" },
@@ -134,6 +136,7 @@ const STORY = [
             <span class="card__photo">${m.photo
               ? `<img src="${esc(m.photo)}" alt="" loading="lazy">`
               : `<span class="card__initials">${esc(initials(m.name))}</span>`}</span>
+            ${m.title ? `<span class="card__badge">${esc(m.title)}</span>` : ""}
             <span class="card__name">${esc(m.name)}</span>
             ${m.nickname ? `<span class="card__nick">“${esc(m.nickname)}”</span>` : ""}
           </span>
