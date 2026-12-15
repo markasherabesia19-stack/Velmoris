@@ -19,14 +19,17 @@ const MEMBERS = [
   { name: "Diann Castillaja", nickname: "", photo: "assets/photos/members/10-castillaja-diann.webp", role: "", likely: "", note: "" },
   { name: "Paul Adrian Daloso", nickname: "", photo: "assets/photos/members/11-daloso-paul-adrian.webp", role: "", likely: "", note: "" },
   { name: "Rose Evit Elis Densing", nickname: "", photo: "assets/photos/members/12-densing-rose-evit-elis.webp", role: "", likely: "", note: "" },
-  { name: "Kurt Clyde Diana", nickname: "", photo: "assets/photos/members/13-diana-kurt-clyde.webp", role: "", likely: "", note: "" },
   { name: "Angela Enoviso", nickname: "", photo: "assets/photos/members/14-enoviso-angela.webp", role: "", likely: "", note: "" },
   { name: "Mel John Estrada", nickname: "", photo: "assets/photos/members/15-estrada-mel-john.webp", role: "", likely: "", note: "" },
+  { name: "Gonzales", nickname: "", photo: "assets/photos/members/16-gonzales.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 16-gonzales.webp
   { name: "Seana Hembra", nickname: "", photo: "assets/photos/members/17-hembra-seana.webp", role: "", likely: "", note: "" },
   { name: "Christy Lenie Ann Kierulf", nickname: "", photo: "assets/photos/members/18-kierulf-christy-lenie-ann.webp", role: "", likely: "", note: "" },
   { name: "Meiji Leaño", nickname: "", photo: "assets/photos/members/19-leano-meiji.webp", role: "", likely: "", note: "" },
   { name: "Anilov Makabenta", nickname: "", photo: "assets/photos/members/20-makabenta-anilov.webp", role: "", likely: "", note: "" },
+  { name: "Olaran", nickname: "", photo: "assets/photos/members/21-olaran.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 21-olaran.webp
   { name: "Michelle Olasca", nickname: "", photo: "assets/photos/members/22-olasca-michelle.webp", role: "", likely: "", note: "" },
+  { name: "Opiaza", nickname: "", photo: "assets/photos/members/23-opiaza.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 23-opiaza.webp
+  { name: "Orita", nickname: "", photo: "assets/photos/members/24-orita.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 24-orita.webp
   { name: "Farche Pabilona", nickname: "", photo: "assets/photos/members/25-pabilona-farche.webp", role: "", likely: "", note: "" },
   { name: "Nathan Gen Palanas", nickname: "", photo: "assets/photos/members/26-palanas-nathan-gen.webp", role: "", likely: "", note: "" },
   { name: "Nazh Fenedict Po", nickname: "", photo: "assets/photos/members/27-po-nazh-fenedict.webp", role: "", likely: "", note: "" },
@@ -34,9 +37,13 @@ const MEMBERS = [
   { name: "Kristine Ramasasa Ramasasa", nickname: "", photo: "assets/photos/members/29-ramasasa-kristine-ramasasa.webp", role: "", likely: "", note: "" },
   { name: "Ian Reign Redoña", nickname: "", photo: "assets/photos/members/30-redona-ian-reign.webp", role: "", likely: "", note: "" },
   { name: "Dwyane Refuerzo", nickname: "", photo: "assets/photos/members/31-refuerzo-dwyane.webp", role: "", likely: "", note: "" },
+  { name: "Rodulfa", nickname: "", photo: "assets/photos/members/32-rodulfa.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 32-rodulfa.webp
   { name: "Nyka Mozel Roguel", nickname: "", photo: "assets/photos/members/33-roguel-nyka-mozel.webp", role: "", likely: "", note: "" },
+  { name: "Sabalbirino", nickname: "", photo: "assets/photos/members/34-sabalbirino.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 34-sabalbirino.webp
   { name: "Viannecyl Faith Taboada", nickname: "", photo: "assets/photos/members/35-taboada-viannecyl-faith.webp", role: "", likely: "", note: "" },
   { name: "Airis Talle", nickname: "", photo: "assets/photos/members/36-talle-airis.webp", role: "", likely: "", note: "" },
+  { name: "Tomagan", nickname: "", photo: "assets/photos/members/37-tomagan.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 37-tomagan.webp
+  { name: "Unay", nickname: "", photo: "assets/photos/members/38-unay.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 38-unay.webp
   { name: "Jan Rick Villaflores", nickname: "", photo: "assets/photos/members/39-villaflores-jan-rick.webp", role: "", likely: "", note: "" },
   { name: "Avery Gail Yu", nickname: "", photo: "assets/photos/members/40-yu-avery-gail.webp", role: "", likely: "", note: "" },
 ];
@@ -367,6 +374,7 @@ const STORY = [
   }
 
   /* ---------- Go ---------- */
+  $("#flockCount").textContent = MEMBERS.length;
   renderFlock();
   renderMemories();
   renderStory();

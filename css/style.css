@@ -372,3 +372,5 @@ body.is-intro .nav { opacity: 0; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   .reveal { opacity: 1; translate: none; }
 }
+
+.flock-count { color: var(--gold); font-weight: 700; }
