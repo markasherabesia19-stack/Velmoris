@@ -9,7 +9,7 @@
 const MEMBERS = [
   // Batch officers first
   { name: "Nazh Fenedict Po", title: "Batch Head", nickname: "", photo: "assets/photos/members/27-po-nazh-fenedict.webp", role: "", likely: "", note: "" },
-  { name: "Aizza Olaran", title: "Batch Secretary", nickname: "", photo: "assets/photos/members/21-olaran.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 21-olaran.webp
+  { name: "Aizza Olaran", title: "Batch Secretary", nickname: "", photo: "assets/photos/members/21-olaran.webp", role: "", likely: "", note: "" },
   // Members
   { name: "Mark Asher Abesia", nickname: "", photo: "assets/photos/members/01-abesia-mark-asher.webp", role: "", likely: "", note: "" },
   { name: "Abraham Alcantara", nickname: "", photo: "assets/photos/members/02-alcantara-abraham.webp", role: "", likely: "", note: "" },
