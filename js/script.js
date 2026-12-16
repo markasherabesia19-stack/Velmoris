@@ -32,7 +32,7 @@ const MEMBERS = [
   { name: "Anilov Makabenta", nickname: "", photo: "assets/photos/members/20-makabenta-anilov.webp", role: "", likely: "", note: "" },
   { name: "Michelle Olasca", nickname: "", photo: "assets/photos/members/22-olasca-michelle.webp", role: "", likely: "", note: "" },
   { name: "Chelzie Opiaza", nickname: "", photo: "assets/photos/members/23-opiaza.webp", role: "", likely: "", note: "" },
-  { name: "Orita", nickname: "", photo: "assets/photos/members/24-orita.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 24-orita.webp
+  { name: "Daniella Orita", nickname: "", photo: "assets/photos/members/24-orita.webp", role: "", likely: "", note: "" },
   { name: "Farche Pabilona", nickname: "", photo: "assets/photos/members/25-pabilona-farche.webp", role: "", likely: "", note: "" },
   { name: "Nathan Gen Palanas", nickname: "", photo: "assets/photos/members/26-palanas-nathan-gen.webp", role: "", likely: "", note: "" },
   { name: "Nina Joan Raagas", nickname: "", photo: "assets/photos/members/28-raagas-nina-joan.webp", role: "", likely: "", note: "" },
