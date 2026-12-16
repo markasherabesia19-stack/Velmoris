@@ -25,7 +25,7 @@ const MEMBERS = [
   { name: "Rose Evit Elis Densing", nickname: "", photo: "assets/photos/members/12-densing-rose-evit-elis.webp", role: "", likely: "", note: "" },
   { name: "Angela Enoviso", nickname: "", photo: "assets/photos/members/14-enoviso-angela.webp", role: "", likely: "", note: "" },
   { name: "Mel John Estrada", nickname: "", photo: "assets/photos/members/15-estrada-mel-john.webp", role: "", likely: "", note: "" },
-  { name: "Gonzales", nickname: "", photo: "assets/photos/members/16-gonzales.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 16-gonzales.webp
+  { name: "Erika Gonzales", nickname: "", photo: "assets/photos/members/16-gonzales.webp", role: "", likely: "", note: "" },
   { name: "Seana Hembra", nickname: "", photo: "assets/photos/members/17-hembra-seana.webp", role: "", likely: "", note: "" },
   { name: "Christy Lenie Ann Kierulf", nickname: "", photo: "assets/photos/members/18-kierulf-christy-lenie-ann.webp", role: "", likely: "", note: "" },
   { name: "Meiji Leaño", nickname: "", photo: "assets/photos/members/19-leano-meiji.webp", role: "", likely: "", note: "" },
