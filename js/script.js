@@ -53,7 +53,7 @@ const MEMBERS = [
 const MEMORIES = [
   { src: "", caption: "The first day as a batch", date: "[Month Year]" },
   { src: "", caption: "That one field trip", date: "[Month Year]" },
-  { src: "", caption: "Late-night review session", date: "[Month Year]" },
+  { src: "assets/photos/memories/batch-poster-2025.webp", caption: "Our batch poster", date: "March 31, 2025", position: "50% 42%" },
   { src: "", caption: "Our first win together", date: "[Month Year]" },
   { src: "", caption: "Random Tuesday chaos", date: "[Month Year]" },
   { src: "", caption: "The last day (for now)", date: "[Month Year]" },
@@ -107,7 +107,7 @@ const STORY = [
   /* ---------- Render content ---------- */
   function polaroidHTML(m, i, rot = 0) {
     const photo = m.src
-      ? `<img src="${esc(m.src)}" alt="${esc(m.caption)}" loading="lazy">`
+      ? `<img src="${esc(m.src)}" alt="${esc(m.caption)}" loading="lazy"${m.position ? ` style="object-position:${esc(m.position)}"` : ""}>`
       : `<span class="polaroid__empty">add a photo</span>`;
     return `
       <figure class="polaroid ${rot !== null ? "reveal" : ""}" style="--r:${rot || 0}deg; --d:${i % 3}">
