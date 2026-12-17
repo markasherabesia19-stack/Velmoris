@@ -39,7 +39,7 @@ const MEMBERS = [
   { name: "Kristine Ramasasa Ramasasa", nickname: "", photo: "assets/photos/members/29-ramasasa-kristine-ramasasa.webp", role: "", likely: "", note: "" },
   { name: "Ian Reign Redoña", nickname: "", photo: "assets/photos/members/30-redona-ian-reign.webp", role: "", likely: "", note: "" },
   { name: "Dwyane Refuerzo", nickname: "", photo: "assets/photos/members/31-refuerzo-dwyane.webp", role: "", likely: "", note: "" },
-  { name: "Rodulfa", nickname: "", photo: "assets/photos/members/32-rodulfa.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 32-rodulfa.webp
+  { name: "Ma. Paz Rodulfa", nickname: "", photo: "assets/photos/members/32-rodulfa.webp", role: "", likely: "", note: "" },
   { name: "Nyka Mozel Roguel", nickname: "", photo: "assets/photos/members/33-roguel-nyka-mozel.webp", role: "", likely: "", note: "" },
   { name: "Sabalbirino", nickname: "", photo: "assets/photos/members/34-sabalbirino.webp", role: "", likely: "", note: "" }, // placeholder photo: replace 34-sabalbirino.webp
   { name: "Viannecyl Faith Taboada", nickname: "", photo: "assets/photos/members/35-taboada-viannecyl-faith.webp", role: "", likely: "", note: "" },
